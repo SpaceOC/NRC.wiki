@@ -1,1 +1,1 @@
-Welcome to the NRC wiki!
+# Yeah. It's NRC documentation.
