@@ -1,1 +1,0 @@
-# Yeah. It's NRC documentation.
