@@ -1,5 +1,7 @@
 Print class
+```c++
 #include "Core/base/print.h"
+```
 
 - `core::print(const std::string& message)` - sending a message (without color).
 - `core::print(const core::colors& color, const std::string& message)` - send message with selected color.
